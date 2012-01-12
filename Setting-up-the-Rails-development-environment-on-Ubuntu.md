@@ -1,3 +1,5 @@
+# Setting up the Rails development environment on Ubuntu
+
 # 1. Install Ruby dependencies 
 
 Install all the packages that are required to compile Ruby. Also install Git and Sqlite3 packages.
