@@ -1,0 +1,1 @@
+Haaga Helia Rails Basic course in Spring 2012
