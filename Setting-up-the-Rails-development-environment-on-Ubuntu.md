@@ -24,11 +24,15 @@ After running these, the `rvm` command should be available in your shell.
 
     rvm install 1.9.2
     rvm use --default 1.9.2
-    gem install bundler
  
 After this, you should have a `ruby` command available whenever you open a shell. You can test this by running `ruby -v` which should print out the ruby version 1.9.2
 
-# 4. Install Rails extensions for GEdit
+# 4. Install required Gems
+
+    gem install bundler
+    gem install rails
+
+# 5. Install Rails extensions for GEdit
 
 If you'd like to use [GEdit](http://projects.gnome.org/gedit/) for editing Ruby/Rails code, [the GEdit Rails extensions](http://runningwithrails.com/2011/02/configuring-gedit-for-rails/) will be very helpful:
 

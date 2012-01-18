@@ -1,6 +1,8 @@
 # Eficode Academy - Ruby on Rails - Basic
 
-[[http://eficode.com/images/logo.png]] **Welcome to Ruby on Rails Basic course provided by Eficode Academy!**
+[[http://eficode.com/images/logo.png]] 
+
+**Welcome to Ruby on Rails Basic course provided by Eficode Academy!**
 
 ## About the course
 
@@ -11,11 +13,11 @@ There will be one team assignment introduced in the middle of the course. In thi
 
 ## Running courses
 
-  * [[Haaga-Helia Ruby on Rails Basic course - Spring 2012|HH-Rails-Basic-Spring-2012]]
+  * [[Haaga Helia - Spring 2012]]
 
 ## Course Chat
 
-We also have a chatroom in Campfire for the course. All the participants should have received a personal email invitation. If you haven't got an account and want one, contact your teacher.
+We also have a chatroom in [[Campfire|https://eficodeacademy.campfirenow.com/]] for the course. All the participants should have received a personal email invitation. If you haven't got an account and want one, contact your teacher.
 
 
 ## Contents
@@ -23,6 +25,11 @@ We also have a chatroom in Campfire for the course. All the participants should 
 ### Session 1: Hello, Rails!
 
 In this session students will learn how to setup Ruby on Rails 3.1 application and related components required to further progress with the course. We will introduce students to Rails architecture, as well as the guiding principles and methodologies. Rails MVC (Model View Controller) architecture and the general flow of Rails framework internals are discussed. Moreover, students will learn basics of Git version control system, Github and deploy a Library application to Heroku. We will examine how to use Rails CLI (Command Line Client) Generator to create our first controller.
+
+* [[Slides|/sessions/1/Eficode_Academy_Rails_Basic_Session_1.pdf]]
+* [[Cheatsheet|/sessions/1/session_1_cheatsheet.pdf]]
+* [[Exercise 1 - Git|/sessions/1/git_exercise.pdf]]
+* [[Exercise 2 - Modify Push|/sessions/1/modify_push_exercise.pdf]]
 
 ### Session 2: Introduction to Ruby
 
