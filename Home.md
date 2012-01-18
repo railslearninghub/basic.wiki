@@ -2,7 +2,7 @@
 
 [[http://eficode.com/images/logo.png]] **Welcome to Ruby on Rails Basic course provided by Eficode Academy!**
 
-## Eficode Academy: Ruby on Rails
+## About the course
 
 The aim of this course is to teach Ruby on Rails Basics that would serve as a foundation for an Intermediate course offered later. After completion of this course, you will learn how to create a database driven Web application with basic functionalities available on the Internet. The entire application developed throughout this course is hosted at Github driven by Git version control system.
 
