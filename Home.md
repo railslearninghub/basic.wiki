@@ -24,6 +24,11 @@ We also have a chatroom in Campfire for the course. All the participants should 
 
 In this session students will learn how to setup Ruby on Rails 3.1 application and related components required to further progress with the course. We will introduce students to Rails architecture, as well as the guiding principles and methodologies. Rails MVC (Model View Controller) architecture and the general flow of Rails framework internals are discussed. Moreover, students will learn basics of Git version control system, Github and deploy a Library application to Heroku. We will examine how to use Rails CLI (Command Line Client) Generator to create our first controller.
 
+* [[Slides|/sessions/1/Eficode_Academy_Rails_Basic_Session_1.pdf]]
+* [[Cheatsheet|/sessions/1/session_1_cheatsheet.pdf]]
+* [[Exercise 1 - Git|/sessions/1/git_exercise.pdf]]
+* [[Exercise 2 - Modify Push|/sessions/1/modify_push_exercise.pdf]]
+
 ### Session 2: Introduction to Ruby
 
 In this session students will learn basics of Ruby necessary to understand the Rails framework. We will learn Ruby syntax, OOP (Object Oriented Programming) design in Ruby, data types, Blocks and Iterators, Control structures, Exceptions and other topics. Students familiar with languages such as Java, JavaScript, PHP, Perl or Python, will find this beautiful language pretty easy to pick up.
