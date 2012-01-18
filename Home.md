@@ -1,6 +1,8 @@
 # Eficode Academy - Ruby on Rails - Basic
 
-[[http://eficode.com/images/logo.png]] **Welcome to Ruby on Rails Basic course provided by Eficode Academy!**
+[[http://eficode.com/images/logo.png]] 
+
+**Welcome to Ruby on Rails Basic course provided by Eficode Academy!**
 
 ## About the course
 
