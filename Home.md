@@ -11,7 +11,7 @@ There will be one team assignment introduced in the middle of the course. In thi
 
 ## Running courses
 
-  * [[Haaga-Helia Ruby on Rails Basic course - Spring 2012|HH-Rails-Basic-Spring-2012]]
+  * [[Haaga-Helia Ruby on Rails Basic course - Spring 2012|Haaga-Helia---Spring-2012]]
 
 ## Course Chat
 
