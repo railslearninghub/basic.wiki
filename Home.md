@@ -15,7 +15,7 @@ There will be one team assignment introduced in the middle of the course. In thi
 
 ## Course Chat
 
-We also have a chatroom in Campfire for the course. All the participants should have received a personal email invitation. If you haven't got an account and want one, contact your teacher.
+We also have a chatroom in [[Campfire|https://eficodeacademy.campfirenow.com/]] for the course. All the participants should have received a personal email invitation. If you haven't got an account and want one, contact your teacher.
 
 
 ## Contents
