@@ -31,6 +31,11 @@ In this session students will learn how to setup Ruby on Rails 3.1 application a
 * [[Exercise 1 - Git|/sessions/1/git_exercise.pdf]]
 * [[Exercise 2 - Modify Push|/sessions/1/modify_push_exercise.pdf]]
 
+Additional references:
+
+* [[Getting Rails setup on Ubuntu workstation|Setting-up-the-Rails-development-environment-on-Ubuntu]]
+* [[Getting Rails setup on Windows|http://railsinstaller.org/]]
+
 ### Session 2: Introduction to Ruby
 
 In this session students will learn basics of Ruby necessary to understand the Rails framework. We will learn Ruby syntax, OOP (Object Oriented Programming) design in Ruby, data types, Blocks and Iterators, Control structures, Exceptions and other topics. Students familiar with languages such as Java, JavaScript, PHP, Perl or Python, will find this beautiful language pretty easy to pick up.
