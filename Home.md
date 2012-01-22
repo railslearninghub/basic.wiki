@@ -38,6 +38,13 @@ After you extracted the sources, change to project directory and execute these c
     # Run latest Database migrations
     rake db:migrate
 
+
+
+
+Furthermore, every commit we do in teachers' repository is described in details. For instance, if you want to see instructions for *session 1* steps in Github, open [[Commits view|https://github.com/Eficode/rails-basic/commits/]] and switch to *session-1* tag as shown below. Then click the *plus* icons to expand the commit message instructions.
+
+[[/images/github_branches.png]]
+
 ***
 
 
