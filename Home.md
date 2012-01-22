@@ -4,6 +4,12 @@
 
 **Welcome to Ruby on Rails Basic course provided by Eficode Academy!**
 
+
+
+***
+
+
+
 ## About the course
 
 The aim of this course is to teach Ruby on Rails Basics that would serve as a foundation for an Intermediate course offered later. After completion of this course, you will learn how to create a database driven Web application with basic functionalities available on the Internet. The entire application developed throughout this course is hosted at Github driven by Git version control system.
@@ -18,6 +24,21 @@ There will be one team assignment introduced in the middle of the course. In thi
 ## Course Chat
 
 We also have a chatroom in [[Campfire|https://eficodeacademy.campfirenow.com/]] for the course. All the participants should have received a personal email invitation. If you haven't got an account and want one, contact your teacher.
+
+
+## What if I missed the session or some code?
+
+If you missed a session or simply want to get the latest code base go to [[Git Tags|https://github.com/Eficode/rails-basic/tags]] of this project. Then click on the session ZIP you want to download. **Note**: Do not try get the future sessions as you will have problems following along in the class.
+
+After you extracted the sources, change to project directory and execute these commands:
+
+    # Install missing package dependencies (Gems)
+    bundle install
+
+    # Run latest Database migrations
+    rake db:migrate
+
+***
 
 
 ## Contents
