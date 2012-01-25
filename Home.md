@@ -68,6 +68,19 @@ Additional references:
 
 In this session students will learn basics of Ruby necessary to understand the Rails framework. We will learn Ruby syntax, OOP (Object Oriented Programming) design in Ruby, data types, Blocks and Iterators, Control structures, Exceptions and other topics. Students familiar with languages such as Java, JavaScript, PHP, Perl or Python, will find this beautiful language pretty easy to pick up.
 
+* [[Slides|/sessions/2/Eficode_Academy_Rails_Basic_Session_2.pdf]]
+* [[Cheatsheet|/sessions/2/ruby_basics_cheatsheet.pdf]]
+* [[Exercise 1 - Strings and Methods|/sessions/2/exercise_1_strings_and_methods.pdf]]
+* [[Exercise 2 - Control Structures|/sessions/2/exercise_2_control_structures.pdf]]
+* [[Exercise 3 - Blocks and More|/sessions/2/exercise_3_blocks_and_more.pdf]]
+
+Additional references
+
+* [[Ruby 1.9 API|http://rubydoc.info/stdlib/core/1.9.2/frames]]
+* [[Why's Poignant Guide to Ruby|http://tiny.cc/poignantguide]]
+* [[Ruby Koans|http://rubykoans.com]]
+* [[Learn Regex The Hard Way|http://regex.learncodethehardway.org/book/]] - for learning regular expressions (not covered in depth during the course but very, very useful!)
+
 ### Session 3: ActiveRecord, Validations and Unit testing
 
 In this session we will start planning a Web application developed throughout this course. Students will create their first Model and learn how to write migrations to reflect Model changes in the SQLite database. Creation of application business logic will be TDD (Test Driven Development), where students first create Unit tests and then write an implementation. In addition, we will learn how to validate Model data and create negative tests.
