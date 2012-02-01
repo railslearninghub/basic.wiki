@@ -88,7 +88,7 @@ In this session we will start planning a Web application developed throughout th
 * [[Slides|/sessions/3/Eficode_Academy_Rails_Basic_Session_3.pdf]]
 * [[Cheatsheet|/sessions/3/crud_validations_cheatsheet.pdf]]
 * [[Exercise 1 - Unit testing the ISBN validator|/sessions/3/exercise_1_unit_testing_the_isbn_validator.pdf]]
-* [[Exercise 2 - Validations and unit testing|/sessions/3/exercise_2_validations_and_unit_testing.pdf]]
+* [[Exercise 2 - Validations and unit testing|/sessions/3/exercise_2_validations_and_unit_tests.pdf]]
 * [[Exercise 3 - Finalizing ISBN validation|/sessions/3/exercise_3_finalizing_isbn_validation.pdf]]
 
 Additional references
