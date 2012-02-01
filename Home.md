@@ -85,6 +85,22 @@ Additional references
 
 In this session we will start planning a Web application developed throughout this course. Students will create their first Model and learn how to write migrations to reflect Model changes in the SQLite database. Creation of application business logic will be TDD (Test Driven Development), where students first create Unit tests and then write an implementation. In addition, we will learn how to validate Model data and create negative tests.
 
+* [[Slides|/sessions/3/Eficode_Academy_Rails_Basic_Session_3.pdf]]
+* [[Cheatsheet|/sessions/3/crud_validations_cheatsheet.pdf]]
+* [[Exercise 1 - Unit testing the ISBN validator|/sessions/3/exercise_1_unit_testing_the_isbn_validator.pdf]]
+* [[Exercise 2 - Validations and unit testing|/sessions/3/exercise_2_validations_and_unit_testing.pdf]]
+* [[Exercise 3 - Finalizing ISBN validation|/sessions/3/exercise_3_finalizing_isbn_validation.pdf]]
+
+Additional references
+
+* [[Testing in Rails|http://guides.rubyonrails.org/testing.html]]
+* [[Ruby 1.9 Test::Unit assertions|http://www.ruby-doc.org/stdlib-1.9.3/libdoc/test/unit/rdoc/Test/Unit/Assertions.html]]
+* [[Rails Migrations|http://guides.rubyonrails.org/migrations.html#using-models-in-your-migrations]]
+* [[Migrations cheatsheet including database type mappings|http://cheat.errtheblog.com/s/migrations/]]
+* [[Active Record Querying|http://guides.rubyonrails.org/active_record_querying.html]]
+* [[Rails validations and callbacks|http://guides.rubyonrails.org/active_record_validations_callbacks.html]]
+* [[Rails for Zombies|http://railsforzombies.org]]
+
 ### Session 4: REST and CRUD
 
 In this session we will extend our Web application with RESTful (Representational State Transfer) controller and learn how to interface with the Model created in the previous session. Further on, CRUD (Create, Read, Update, Delete) concept will be studied together with core HTTP methods used in Rails application development: GET, POST, PUT, DELETE. The implementation developed in this session will be supported by Rails functional tests. We will end the session with adding HTML forms, JavaScript/CSS assets, form validations, as well as learn how to use Rails partials.
