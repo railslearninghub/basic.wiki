@@ -105,6 +105,19 @@ Additional references
 
 In this session we will extend our Web application with RESTful (Representational State Transfer) controller and learn how to interface with the Model created in the previous session. Further on, CRUD (Create, Read, Update, Delete) concept will be studied together with core HTTP methods used in Rails application development: GET, POST, PUT, DELETE. The implementation developed in this session will be supported by Rails functional tests. We will end the session with adding HTML forms, JavaScript/CSS assets, form validations, as well as learn how to use Rails partials.
 
+* [[Slides|/sessions/4/Eficode_Academy_Rails_Basic_Session_4.pdf]]
+* [[Cheatsheet|/sessions/4/rest_crud_cheatsheet.pdf]]
+* [[Exercise 1 - Show a Book|/sessions/4/rest_crud_ex_1.pdf]]
+* [[Exercise 2 - Book Edit and Update|/sessions/4/rest_crud_ex_2.pdf]]
+
+Additional references
+
+* [[Resource Routing|http://guides.rubyonrails.org/routing.html#resource-routing-the-rails-default]]
+* [[Rendering Partials|http://guides.rubyonrails.org/layouts_and_rendering.html#using-partials]]
+* [[Functional Tests|http://guides.rubyonrails.org/testing.html#functional-tests-for-your-controllers]]
+* [[How I Explained REST to My Wife|http://tomayko.com/writings/rest-to-my-wife]]
+* [[CRUD is not REST!|http://nicksda.apotomo.de/2010/10/rails-misapprehensions-crud-is-not-rest]]
+
 ### Session 5: Associations. Active Record Query Interface
 
 In this session we will add more Models to our Web application and learn how Rails associations work and map to the relational database. We will generate a Rails scaffold to speed up implementation and show the relation to CRUD studied in the previous session. We'll also see how model relationships can be expressed in the controller layer using nested resources.
