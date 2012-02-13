@@ -122,7 +122,21 @@ Additional references
 
 In this session we will add more Models to our Web application and learn how Rails associations work and map to the relational database. We will generate a Rails scaffold to speed up implementation and show the relation to CRUD studied in the previous session. We'll also see how model relationships can be expressed in the controller layer using nested resources.
 
-We will extend our Web application with Searching functionality by utilizing Rails Active Record Query Interface. Students will learn how to query objects, order results, scopes, joining tables and more. Moreover, we will add a pagination to the search results UI and basic filtering.
+We will extend our Web application with Searching functionality by utilizing Rails Active Record Query Interface. Students will learn how to query objects, order results, scopes, joining tables and more.
+
+* [[Slides|/sessions/5/Eficode_Academy_Rails_Basic_Session_5.pdf]]
+* [[Exercise 1 - Reservation model|/sessions/5/exercise_1.pdf]]
+* [[Exercise 2 - Reservation create|/sessions/5/exercise_2.pdf]]
+* [[Homework - Implementing Books searching|/sessions/5/homework.pdf]]
+
+Additional references
+
+* [[Rails Validations and Callbacks|http://guides.rubyonrails.org/active_record_validations_callbacks.html]]
+* [[Resource Routing|http://guides.rubyonrails.org/routing.html#resource-routing-the-rails-default]]
+* [[Rendering Partials|http://guides.rubyonrails.org/layouts_and_rendering.html#using-partials]]
+* [[Functional Tests|http://guides.rubyonrails.org/testing.html#functional-tests-for-your-controllers]]
+* [[ActiveRecord Querying|http://guides.rubyonrails.org/active_record_querying.html]]
+
 
 ### Session 6: Asset Pipeline and jQuery
 
