@@ -144,7 +144,7 @@ In this session we will learn what is Asset Pipeline and best practices organizi
 
 ### Session 7: Team Assignment Workshop
 
-In this session everyone can work on their team assignment ideas and implementations. Tair & Tero will help out with problems and give implementation tips. Note that this is only one day before the demos so we should already be finalizing the features in this session. 
+In this session everyone can work on their team assignment ideas and implementations. Tair & Tero will help out with problems and give implementation tips. Note that this is only one session before the demos so we should already be finalizing the features in this session. 
 
 ### Session 8: Demos
 
