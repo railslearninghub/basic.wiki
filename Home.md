@@ -136,6 +136,7 @@ Additional references
 * [[Rendering Partials|http://guides.rubyonrails.org/layouts_and_rendering.html#using-partials]]
 * [[Functional Tests|http://guides.rubyonrails.org/testing.html#functional-tests-for-your-controllers]]
 * [[ActiveRecord Querying|http://guides.rubyonrails.org/active_record_querying.html]]
+* [[Foreign key constraints on Database level with foreigner gem|https://github.com/matthuhiggins/foreigner]]
 
 
 ### Session 6: Asset Pipeline and jQuery
@@ -149,4 +150,3 @@ In this session everyone can work on their team assignment ideas and implementat
 ### Session 8: Demos
 
 We will end the Ruby on Rails Application Development course by having team assignment demos. Every team will present what has been extended and how. We will then discuss and evaluate every teams’ work by providing improvement suggestions and corrections. The team behind the best feature selected by voting will get a prize from Eficode.
-
