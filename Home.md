@@ -143,6 +143,21 @@ Additional references
 
 In this session we will learn what is Asset Pipeline and best practices organizing JavaScript and CSS assets in Rails application. We will also dive into jQuery basics to add frontend behaviours to our application. Moreover, we will learn about Rails responders that are very useful for building APIs and exporting data in formats such as XML, JSON, etc.
 
+* [[Slides|/sessions/6/Eficode_Academy_Rails_Basic_Session_6.pdf]]
+* [[Cheatsheet|/sessions/6/responders_assets_ajax_cheatsheet.pdf]]
+* [[Exercise 1 - Bootstrapping The Layout|/sessions/6/bootstrap_exercise.pdf]]
+* [[Exercise 2 - Ajax for Reservation|/sessions/6/ajax_exercise.pdf]]
+
+Additional references
+
+* [[Rendering in Rails|http://tinyurl.com/rails-rendering]]
+* [[Rails Asset Pipeline|http://guides.rubyonrails.org/asset_pipeline.html]]
+* [[Twitter Bootstrap|http://twitter.github.com/bootstrap/]]
+* [[twitter-bootstrap-rails gem|https://github.com/seyhunak/twitter-bootstrap-rails]]
+* [[jQuery|http://jquery.com/]]
+* [[Searchable jQuery Documentation|http://jqapi.com/]]
+* [[RailsCasts: Unobtrusive JavaScript|http://railscasts.com/episodes/205-unobtrusive-javascript]]
+
 ### Session 7: Team Assignment Workshop
 
 In this session everyone can work on their team assignment ideas and implementations. Tair & Tero will help out with problems and give implementation tips. Note that this is only one session before the demos so we should already be finalizing the features in this session. 
