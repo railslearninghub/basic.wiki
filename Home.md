@@ -157,6 +157,7 @@ Additional references
 * [[jQuery|http://jquery.com/]]
 * [[Searchable jQuery Documentation|http://jqapi.com/]]
 * [[RailsCasts: Unobtrusive JavaScript|http://railscasts.com/episodes/205-unobtrusive-javascript]]
+* [[RailsCasts: Twitter Bootstrap Basics|http://railscasts.com/episodes/328-twitter-bootstrap-basics]]
 
 ### Session 7: Team Assignment Workshop
 
