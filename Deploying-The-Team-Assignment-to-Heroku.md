@@ -1,4 +1,5 @@
-We should have everything set up in the app to be able to deploy to Heroku.
+You can easily make your team assignment app available for everyone on the web, using Heroku.
+
 To do this, follow these steps:
 
 Create a Heroku account for yourself at [heroku.com](http://heroku.com/), if you don't already have one
