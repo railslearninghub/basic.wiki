@@ -163,6 +163,8 @@ Additional references
 
 In this session everyone can work on their team assignment ideas and implementations. Tair & Tero will help out with problems and give implementation tips. Note that this is only one session before the demos so we should already be finalizing the features in this session. 
 
+* [[Deploying The Team Assignment to Heroku|https://github.com/Eficode/rails-basic/wiki/Deploying-The-Team-Assignment-to-Heroku]]
+
 ### Session 8: Demos
 
 We will end the Ruby on Rails Application Development course by having team assignment demos. Every team will present what has been extended and how. We will then discuss and evaluate every teams’ work by providing improvement suggestions and corrections. The team behind the best feature selected by voting will get a prize from Eficode.
