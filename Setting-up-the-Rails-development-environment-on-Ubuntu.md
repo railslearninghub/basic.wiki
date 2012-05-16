@@ -1,3 +1,6 @@
+*Note*: These instructions are based on http://ryanbigg.com/2010/12/ubuntu-ruby-rvm-rails-and-you/ which are more up-to-date for Ruby 1.9.3 and Rails 3.2
+
+
 # Setting up the Rails development environment on Ubuntu
 
 # 1. Install Ruby dependencies 
